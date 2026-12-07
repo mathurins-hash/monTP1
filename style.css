@@ -1,0 +1,233 @@
+/* Réinitialisation des marges et des espacements */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenu principal */
+main {
+    background-color: #252525;
+    color: white;
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* En-tête */
+header {
+    background-color: #111111;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: #e32636;
+    padding: 15px;
+}
+
+header p {
+    color: white;
+}
+
+/* Menu de navigation */
+nav {
+    background-color: #b51f2b;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+#cont-liens {
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+}
+
+#cont-liens a:hover {
+    color: black;
+}
+
+/* Section des marques */
+#marques {
+    background-color: #333333;
+    padding: 15px;
+}
+
+/* Titres */
+h2 {
+    color: #ff3949;
+    text-align: left;
+    padding: 10px;
+}
+
+h3 {
+    color: #ff6975;
+    padding: 10px;
+}
+
+/* Paragraphes*/
+p {
+    text-indent: 25px;
+    margin-bottom: 15px;
+}
+
+/* Organisation du texte et des photos */
+#cont-p-imgs {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#cont-p {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#cont-imgs {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: self-start;
+}
+
+/* Images et légendes */
+figure {
+    text-align: center;
+    margin: 10px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+figure img {
+    width: 90%;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid #e32636;
+}
+
+figcaption {
+    font-weight: bold;
+    color: #eeeeee;
+    padding: 5px;
+}
+
+/* Section de la mécanique */
+#mecanique {
+    background-color: #292929;
+    padding: 15px;
+}
+
+#cont-p-mecanique {
+    padding: 10px;
+}
+
+#cont-imgs-moteur {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#cont-imgs-moteur figure {
+    width: 45%;
+}
+
+/* Liste à puces */
+ul {
+    margin-left: 40px;
+    padding: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Section du circuit */
+#circuit {
+    background-color: #333333;
+    padding: 15px;
+}
+
+#cont-p-circuit {
+    padding: 10px;
+}
+
+#circuit figure img {
+    width: 80%;
+}
+
+/* Bas de page */
+footer {
+    background-color: #111111;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    text-align: center;
+}
+
+footer a {
+    color: #ff6975;
+}
+
+/* Bouton fixe */
+#retour-haut {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #e32636;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+    main {
+        width: 100%;
+    }
+
+    #cont-p-imgs {
+        flex-direction: column;
+    }
+
+
+    #cont-imgs {
+        width: 100%;
+    }
+
+    #cont-imgs-moteur {
+        flex-direction: column;
+    }
+
+    #cont-imgs-moteur figure {
+        width: 90%;
+    }
+
+    #cont-liens {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    #circuit figure img {
+        width: 100%;
+    }
+
